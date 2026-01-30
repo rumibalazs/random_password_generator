@@ -3,39 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
     <link rel="stylesheet" href="css.css">
 
     <title>Random password generator</title>
 </head>
 <body>
-
-    <h1>Random password generator:</h1>
-    
-    <div>
-        A jelszavad:
-        <input type="text" name="password" id="psw" readonly>
-        <button id="generate" type="submit">GENERÁLJ!</button>
-        <button id="copy" type="button">Másolás</button> <br>
+    <div class="row">
+        <div>
+            <h1>Jelszó generátor</h1>
+        </div>
     </div>
-    <div>
-        <label>Válaszd ki, hogy hány karakteres jelszavat szeretnél</label> <br>
-        <select name="length" id="pswlength">
-            <option selected hidden>Válassz</option>
-            <option value="8">8 karakter</option>
-            <option value="10">10 karakter</option>
-            <option value="12">12 karakter</option>
-            <option value="14">14 karakter</option>
-        </select> <br>
-        <span>Válaszd ki, hogy mit szeretnél  bele a jelszavadba</span> <br>
-        <input type="checkbox" name="lc" id="lc">
-        <label>Kis betűk (abc)</label> <br>
-        <input type="checkbox" name="uc" id="uc">
-        <label>Nagy betűk (ABC)</label> <br>
-        <input type="checkbox" name="n" id="n">
-        <label>Számok (123)</label> <br>
-        <input type="checkbox" name="s" id="s">
-        <label>Szimbólumok (#&@)</label>
-    </div>
+        
+        <div class="pswWhole row">
+            <div class="pswGenerated">
+                A jelszavad:
+                <input type="text" name="password" id="psw" readonly> <br>
+                <button class="buttons" id="generate" type="submit">GENERÁLJ!</button>
+                <button class="buttons" id="copy" type="button">Másolás</button> <br>
+            </div>
+            <div class="pswIncludes">
+                <label>Válaszd ki, hogy hány karakteres jelszavat szeretnél</label> <br>
+                <select name="length" id="pswlength">
+                    <option selected hidden>Válassz</option>
+                    <option value="8">8 karakter</option>
+                    <option value="10">10 karakter</option>
+                    <option value="12">12 karakter</option>
+                    <option value="14">14 karakter</option>
+                </select> <br>
+                <span>Válaszd ki, hogy mit szeretnél  bele a jelszavadba</span> <br>
+                <input type="checkbox" name="lc" id="lc">
+                <label>Kis betűk (abc)</label> <br>
+                <input type="checkbox" name="uc" id="uc">
+                <label>Nagy betűk (ABC)</label> <br>
+                <input type="checkbox" name="n" id="n">
+                <label>Számok (123)</label> <br>
+                <input type="checkbox" name="s" id="s">
+                <label>Szimbólumok (#&@)</label>
+            </div>
+        </div>
     <script src="app.js"></script>
 </body>
 </html>

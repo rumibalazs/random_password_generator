@@ -6,3 +6,57 @@ fő dolgok = 15616d
 másodlagos cuccok = ff7d00
 harmadlagos cuccok = 78290f
 */
+
+body
+{
+    background-color: #ffecd1;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #001524;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1
+{
+    font-weight: bold;
+}
+
+select
+{
+    background-color: #ffecd1;
+    text-align: center;
+    border: none;
+    border-radius: 2em;
+}
+
+input
+{
+    background-color: #ffecd1;
+    border-radius: 2em;
+    text-align: center;
+}
+
+.pswWhole
+{
+    background-color: #ff7d00;
+    margin: 15%;
+    line-height: 1.7;
+    border-radius: 2em;
+}
+
+.buttons
+{
+    transition-duration: 0.5s;
+    margin: 10px;
+    border-radius: 1em;
+    border: none;
+    background-color: #15616d;
+    color: #ffffff;
+}
+.buttons:hover
+{
+    transition-duration: 0.5s;
+    box-shadow: 3px 3px 3px #78290f;
+}
